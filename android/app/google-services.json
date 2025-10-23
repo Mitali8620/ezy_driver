@@ -1,0 +1,127 @@
+{
+  "project_info": {
+    "project_number": "697431533903",
+    "firebase_url": "https://ezy-admin-5ce73-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "ezy-admin-5ce73",
+    "storage_bucket": "ezy-admin-5ce73.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:697431533903:android:2cfac896fcd45bf7c3bd3a",
+        "android_client_info": {
+          "package_name": "com.emart.driver"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "697431533903-njv8u8qrb5u97gpp6qieaest89n3vrko.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmhR9IvSDF33ZFjn9xqPGKRcEkc_TSJOo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "697431533903-njv8u8qrb5u97gpp6qieaest89n3vrko.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "697431533903-0sc5gjf808b6o4thh1m06lgfrumu07bg.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.emart.store"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:697431533903:android:1bd1c45caf559b27c3bd3a",
+        "android_client_info": {
+          "package_name": "com.emart.emartconsumer"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "697431533903-njv8u8qrb5u97gpp6qieaest89n3vrko.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmhR9IvSDF33ZFjn9xqPGKRcEkc_TSJOo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "697431533903-njv8u8qrb5u97gpp6qieaest89n3vrko.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "697431533903-0sc5gjf808b6o4thh1m06lgfrumu07bg.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.emart.store"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:697431533903:android:5298fd1948ccde3bc3bd3a",
+        "android_client_info": {
+          "package_name": "com.emart.store"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "697431533903-584vvg5tq0u0o44fhfq0hou871ei9s5f.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.emart.store",
+            "certificate_hash": "ad80ad1caa7882db110750bce07b5592b196944d"
+          }
+        },
+        {
+          "client_id": "697431533903-njv8u8qrb5u97gpp6qieaest89n3vrko.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmhR9IvSDF33ZFjn9xqPGKRcEkc_TSJOo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "697431533903-njv8u8qrb5u97gpp6qieaest89n3vrko.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "697431533903-0sc5gjf808b6o4thh1m06lgfrumu07bg.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.emart.store"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
